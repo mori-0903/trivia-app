@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trivia-app — Short-Form Trivia Video Studio</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #334155;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 32px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        color: var(--muted);
+        margin: 0 0 24px;
+      }
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 1.15rem;
+        color: var(--accent);
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        color: var(--bg);
+        background: var(--accent);
+      }
+      .btn.secondary {
+        background: transparent;
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+      footer {
+        margin-top: 32px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+        margin: 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <h1>trivia-app</h1>
+        <p class="subtitle">
+          Short-form educational trivia video creation &amp; publishing tool / 雑学ショート動画制作・投稿ツール
+        </p>
+
+        <h2>Overview / 概要</h2>
+        <p>
+          <strong>trivia-app</strong> is a creator desktop utility for generating vertical educational trivia videos
+          (scripts, voice narration, captions, and MP4 rendering) and uploading finished videos to the creator's own
+          connected social media accounts, including TikTok via the official TikTok Content Posting API.
+        </p>
+        <p>
+          <strong>trivia-app</strong> は、縦型の雑学ショート動画（台本・音声・字幕・MP4書き出し）を作成し、
+          クリエイター本人が認可したSNSアカウント（TikTok Content Posting API を含む）へ下書き転送・投稿するためのデスクトップツールです。
+        </p>
+
+        <h2>Key Features / 主な機能</h2>
+        <ul>
+          <li>Create and preview 9:16 short-form trivia videos locally on your device.</li>
+          <li>Authenticate securely with TikTok via OAuth 2.0 (PKCE) with explicit user consent.</li>
+          <li>Upload rendered MP4 videos to the user's TikTok Inbox as drafts (<code>video.upload</code>) or publish directly (<code>video.publish</code>) only when triggered by the user.</li>
+        </ul>
+
+        <div class="links">
+          <a class="btn" href="./terms.html">Terms of Service / 利用規約</a>
+          <a class="btn secondary" href="./privacy.html">Privacy Policy / プライバシーポリシー</a>
+        </div>
+      </section>
+
+      <footer>
+        <p>
+          &copy; 2026 trivia-app &middot;
+          <a href="./terms.html">Terms of Service</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
